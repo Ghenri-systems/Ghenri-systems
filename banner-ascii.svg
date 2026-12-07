@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 265" width="960" height="265">
+<title>Casa na árvore sob a lua, em arte ASCII animada</title>
+<defs><linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#090e20"/><stop offset="1" stop-color="#152a39"/></linearGradient></defs>
+<style>
+text{font-family:Consolas,'Courier New',monospace;white-space:pre}
+.star{fill:#c0dbff;font-size:16px;animation:twinkle 3.6s ease-in-out infinite alternate}
+.window{fill:#ffd58c;animation:lantern 2.7s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.22}to{opacity:.9}}
+@keyframes lantern{from{opacity:.67}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.star,.window{animation:none}}
+</style>
+<rect width="960" height="265" rx="12" fill="url(#sky)"/>
+<g><text x="25" y="20" class="star" style="animation-delay:-0s">+</text>
+<text x="162" y="73" class="star" style="animation-delay:-0.3333333333333333s">·</text>
+<text x="299" y="126" class="star" style="animation-delay:-0.6666666666666666s">·</text>
+<text x="436" y="179" class="star" style="animation-delay:-1s">·</text>
+<text x="573" y="46" class="star" style="animation-delay:-1.3333333333333333s">·</text>
+<text x="710" y="99" class="star" style="animation-delay:-1.6666666666666667s">·</text>
+<text x="847" y="152" class="star" style="animation-delay:-2s">·</text>
+<text x="74" y="205" class="star" style="animation-delay:-2.3333333333333335s">·</text>
+<text x="211" y="72" class="star" style="animation-delay:-2.6666666666666665s">·</text>
+<text x="348" y="125" class="star" style="animation-delay:-0s">·</text>
+<text x="485" y="178" class="star" style="animation-delay:-0.3333333333333333s">·</text>
+<text x="622" y="45" class="star" style="animation-delay:-0.6666666666666666s">+</text>
+<text x="759" y="98" class="star" style="animation-delay:-1s">·</text>
+<text x="896" y="151" class="star" style="animation-delay:-1.3333333333333333s">·</text>
+<text x="123" y="204" class="star" style="animation-delay:-1.6666666666666667s">·</text>
+<text x="260" y="71" class="star" style="animation-delay:-2s">·</text>
+<text x="397" y="124" class="star" style="animation-delay:-2.3333333333333335s">·</text>
+<text x="534" y="177" class="star" style="animation-delay:-2.6666666666666665s">·</text>
+<text x="671" y="44" class="star" style="animation-delay:-0s">·</text>
+<text x="808" y="97" class="star" style="animation-delay:-0.3333333333333333s">·</text>
+<text x="35" y="150" class="star" style="animation-delay:-0.6666666666666666s">·</text>
+<text x="172" y="203" class="star" style="animation-delay:-1s">·</text>
+<text x="309" y="70" class="star" style="animation-delay:-1.3333333333333333s">+</text>
+<text x="446" y="123" class="star" style="animation-delay:-1.6666666666666667s">·</text>
+<text x="583" y="176" class="star" style="animation-delay:-2s">·</text>
+<text x="720" y="43" class="star" style="animation-delay:-2.3333333333333335s">·</text>
+<text x="857" y="96" class="star" style="animation-delay:-2.6666666666666665s">·</text>
+<text x="84" y="149" class="star" style="animation-delay:-0s">·</text>
+<text x="221" y="202" class="star" style="animation-delay:-0.3333333333333333s">·</text>
+<text x="358" y="69" class="star" style="animation-delay:-0.6666666666666666s">·</text>
+<text x="495" y="122" class="star" style="animation-delay:-1s">·</text>
+<text x="632" y="175" class="star" style="animation-delay:-1.3333333333333333s">·</text>
+<text x="769" y="42" class="star" style="animation-delay:-1.6666666666666667s">·</text>
+<text x="906" y="95" class="star" style="animation-delay:-2s">+</text>
+<text x="133" y="148" class="star" style="animation-delay:-2.3333333333333335s">·</text>
+<text x="270" y="201" class="star" style="animation-delay:-2.6666666666666665s">·</text>
+<text x="407" y="68" class="star" style="animation-delay:-0s">·</text>
+<text x="544" y="121" class="star" style="animation-delay:-0.3333333333333333s">·</text>
+<text x="681" y="174" class="star" style="animation-delay:-0.6666666666666666s">·</text>
+<text x="818" y="41" class="star" style="animation-delay:-1s">·</text>
+<text x="45" y="94" class="star" style="animation-delay:-1.3333333333333333s">·</text></g>
+<g fill="#efdfa8" font-size="13" opacity=".95" xml:space="preserve">
+<text x="705" y="42">   .---.</text>
+<text x="705" y="52">  /     \</text>
+<text x="705" y="62"> |  .    |</text>
+<text x="705" y="72"> |    .  |</text>
+<text x="705" y="82">  \     /</text>
+<text x="705" y="92">   '---'</text>
+</g>
+<g fill="#557684" font-size="12" xml:space="preserve">
+<text x="36" y="224">    /\        /\           /\    /\</text>
+<text x="36" y="237">   /^^\  /\  /**\    /\   /^^\  /^^\</text>
+<text x="36" y="250">__/____\/__\/____\__/__\_/____\/____\__</text>
+<text x="650" y="224">     /\            /\           /\</text>
+<text x="650" y="237">    /^^\    /\    /**\    /\   /^^\</text>
+<text x="650" y="250">___/____\__/__\__/____\__/__\_/____\__</text>
+</g>
+<g font-size="15" xml:space="preserve">
+<text x="275" y="43" fill="#8abcaa">                .-^^^^^^^^^^^^-.</text>
+<text x="275" y="56.2" fill="#8abcaa">            .-^^                ^^-.</text>
+<text x="275" y="69.4" fill="#8abcaa">         .-^    .-////////////-.   ^-.</text>
+<text x="275" y="82.6" fill="#cfad88">        /      /________________\     \</text>
+<text x="275" y="95.8" fill="#cfad88">       (       |  __      __    |      )</text>
+<text x="275" y="109" fill="#cfad88">     .-^       | |<tspan class="window">::</tspan>|    |<tspan class="window">::</tspan>|   |      ^-.</text>
+<text x="275" y="122.19999999999999" fill="#cfad88">    (__________| |__|    |__|   |_________)</text>
+<text x="275" y="135.39999999999998" fill="#cfad88">         ------|_______[]_______|------</text>
+<text x="275" y="148.6" fill="#ae8f76">          ===========/==\==============</text>
+<text x="275" y="161.8" fill="#ae8f76">                 \\ / || \ //       |</text>
+<text x="275" y="175" fill="#ae8f76">                  \\  ||  //        |=|</text>
+<text x="275" y="188.2" fill="#ae8f76">                   \\ || //         |=|</text>
+<text x="275" y="201.39999999999998" fill="#ae8f76">                      ||||          |=|</text>
+<text x="275" y="214.6" fill="#ae8f76">                      ||||          |=|</text>
+<text x="275" y="227.79999999999998" fill="#ae8f76">                     /||||\         | |</text>
+<text x="275" y="241" fill="#8abcaa">         _.._,,_____/______\____,,._|_|__</text>
+</g>
+</svg>

@@ -1,4 +1,4 @@
-![Farol animado sob o céu estrelado](./farol-animado.png)
+<img src="./farol-animado.png" alt="Farol animado sob o céu estrelado" width="100%">
 
 <div align="center">
 

@@ -1,4 +1,4 @@
-![Casa na árvore sob a lua em arte ASCII animada](./banner-ascii.svg)
+![Farol animado sob o céu estrelado](./farol-animado.gif)
 
 <div align="center">
 

@@ -1,3 +1,5 @@
+![Casa na árvore sob a lua em arte ASCII animada](./banner-ascii.svg)
+
 <div align="center">
 
 # Gustavo Henrique

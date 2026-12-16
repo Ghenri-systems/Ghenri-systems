@@ -1,53 +1,43 @@
-<img src="./farol-animado.png" alt="Farol animado sob o céu estrelado" width="100%">
+<img src="assets/setup.gif" width="100%" alt="Mesa de trabalho à noite, com uma consulta SQL, código e um painel hospitalar nos monitores">
 
 <div align="center">
-
-# Gustavo Henrique
-
-### Aprendendo programação, Git e modelagem de processos
-
-Estou no começo da minha jornada na tecnologia. Gosto de aprender na prática, registrar minha evolução e transformar ideias em projetos.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)
-
+<h1>Gustavo Henrique</h1>
+<img src="assets/titulo.svg" width="540" alt="Sistemas hospitalares, SQL e análise de processos, desenvolvimento web">
+<p>Trabalho com tecnologia em saúde e estou aprendendo a desenvolver aplicações web.</p>
 </div>
 
----
+<p>No dia a dia, configuro módulos de sistemas hospitalares e laboratoriais, dou suporte às equipes e preparo materiais para quem vai usar o sistema no dia a dia.</p>
 
-## 👋 Sobre mim
+<p>Uma parte do meu trabalho é entender de onde vem o número que aparece em um relatório. Para isso, acompanho o processo com a equipe, confiro as regras de negócio e consulto os dados no Firebird.</p>
 
-Estou aprendendo os fundamentos da programação e começando a organizar meus projetos com Git e GitHub.
+<h2>Experiência</h2>
 
-No dia a dia, trabalho com sistemas de gestão hospitalar: configuro e dou suporte a sistemas, escrevo consultas SQL, ajusto relatórios e mapeio processos. Agora quero somar a isso uma base sólida de programação.
+<ul>
+<li><strong>Sistemas de saúde.</strong> Trabalho com HIS, LIS, SISAIH, CNES e BPA.</li>
+<li><strong>Dados e relatórios.</strong> Escrevo consultas SQL e ajusto relatórios no InfoMaker.</li>
+<li><strong>Processos.</strong> Uso BPMN para documentar fluxos de internação e faturamento.</li>
+</ul>
 
-## 📚 O que estou mexendo
+<h2>Tecnologias e ferramentas</h2>
 
-- Lógica de programação
-- JavaScript e TypeScript — próximo passo nos meus estudos
-- Git e GitHub para acompanhar meus projetos
-- BPMN e modelagem de processos (fluxos de internação e faturamento hospitalar)
-- InfoMaker — relatórios em SQL e estrutura visual
-- HIS (Hospital Information System)
-- LIS (Laboratory Information System)
-- SQL e Firebird — consultas, filtros por data e regras de negócio
-- Instalação, configuração e backup de sistemas
-- Suporte de TI e criação de apresentações para ensinar o uso de módulos
+<p><strong>Desenvolvimento e estudos</strong></p>
 
-### Exercícios de programação
+<p><img src="assets/html5.svg" alt="HTML5"> <img src="assets/css3.svg" alt="CSS3"> <img src="assets/javascript.svg" alt="JavaScript"> <img src="assets/typescript.svg" alt="TypeScript"></p>
 
-Pequenos estudos e exercícios para praticar lógica, aprender conceitos novos e acompanhar minha evolução.
+<p><strong>Banco de dados e processos</strong></p>
 
-## 🌱 Minha jornada
+<p><img src="assets/sql.svg" alt="SQL"> <img src="assets/firebird.svg" alt="Firebird"> <img src="assets/bpmn.svg" alt="BPMN"> <img src="assets/infomaker.svg" alt="InfoMaker"></p>
 
-Cada projeto é uma oportunidade de aprender algo novo. Estou construindo minha base passo a passo e compartilhando por aqui o que desenvolver.
+<p><strong>Ferramentas</strong></p>
 
----
+<p><img src="assets/git.svg" alt="Git"> <img src="assets/github.svg" alt="GitHub"> <img src="assets/vs-code.svg" alt="VS Code"></p>
 
-<div align="center">
+<p>Estou estudando JavaScript e TypeScript e aprendendo a trabalhar com Git e GitHub. Nos meus projetos, uso IA como apoio para escrever e revisar código em JavaScript, HTML, CSS e PowerShell.</p>
 
-*Em constante aprendizado — um passo e um commit de cada vez.*
+<h2>Atividade no GitHub</h2>
 
-</div>
+<p><strong>7 repositórios pessoais</strong> · 1 público e 6 privados. Também participo de uma organização com 3 repositórios privados.</p>
+
+<img src="assets/atividade.svg" width="100%" alt="15 contribuições públicas e 43 commits privados, distribuídos em 13 dias de atividade">
+
+<p><sub>Atualizado em 15/12/2026. A atividade privada inclui meus commits nas branches principais dos repositórios pessoais.</sub></p>

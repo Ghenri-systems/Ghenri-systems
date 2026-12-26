@@ -32,7 +32,7 @@
 
 <p><img src="assets/git.svg" alt="Git"> <img src="assets/github.svg" alt="GitHub"> <img src="assets/vs-code.svg" alt="VS Code"></p>
 
-<p>Estou estudando JavaScript e TypeScript e aprendendo a trabalhar com Git e GitHub. Nos meus projetos, uso IA como apoio para escrever e revisar código em JavaScript, HTML, CSS e PowerShell.</p>
+<p>Estou estudando JavaScript e TypeScript e aprendendo a trabalhar com Git e GitHub. Nos meus projetos, uso IA como apoio para escrever e revisar código em JavaScript, HTML e CSS.</p>
 
 <h2>Atividade no GitHub</h2>
 
